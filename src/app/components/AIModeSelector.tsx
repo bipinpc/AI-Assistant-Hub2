@@ -28,11 +28,11 @@ export function AIModeSelector({ selectedMode, onModeChange, primaryColor = '#41
 
   return (
     <div className="border-b dark:border-white/10 bg-gradient-to-br from-white via-gray-50 to-white dark:from-[#1a1a1a] dark:via-[#151515] dark:to-[#1a1a1a]">
-      <div className="px-4 sm:px-6 py-3 sm:py-3.5">
+      <div className="px-4 sm:px-6 py-1.5 sm:py-2">
         <div className="mx-auto max-w-4xl">
           {/* Header */}
-          <div className="mb-3">
-            <h3 className="text-sm font-semibold text-gray-900 dark:text-white mb-0.5 flex items-center gap-2">
+          <div className="mb-0.5">
+            <h3 className="text-sm font-semibold text-gray-900 dark:text-white mb-0 flex items-center gap-2">
               <span className="relative flex h-2 w-2">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-blue-400 opacity-75"></span>
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-blue-500"></span>
@@ -41,7 +41,7 @@ export function AIModeSelector({ selectedMode, onModeChange, primaryColor = '#41
             </h3>
             
             {/* Subtitle and Status Badge - Centered Row */}
-            <div className="flex items-center justify-start gap-3 mb-2.5">
+            <div className="flex items-center justify-start gap-3 mb-1">
               <p className="text-xs text-gray-500 dark:text-gray-400">
                 {config.subtitle}
               </p>
@@ -50,7 +50,7 @@ export function AIModeSelector({ selectedMode, onModeChange, primaryColor = '#41
                 initial={{ opacity: 0, scale: 0.9 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ delay: 0.1 }}
-                className="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-gray-100 dark:bg-white/5 border border-gray-200 dark:border-white/10"
+                className="flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-gray-100 dark:bg-white/5 border border-gray-200 dark:border-white/10"
               >
                 <div className="h-1.5 w-1.5 rounded-full bg-green-500 animate-pulse"></div>
                 <span className="text-[10px] sm:text-xs font-medium text-gray-600 dark:text-gray-300 whitespace-nowrap">
@@ -64,7 +64,7 @@ export function AIModeSelector({ selectedMode, onModeChange, primaryColor = '#41
           <div 
             role="radiogroup" 
             aria-label={config.title}
-            className="relative grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3"
+            className="relative grid grid-cols-1 sm:grid-cols-2 gap-1.0 sm:gap-1.5"
           >
             {config.modes.map((mode) => {
               const isSelected = selectedMode === mode.id;
@@ -111,7 +111,7 @@ export function AIModeSelector({ selectedMode, onModeChange, primaryColor = '#41
 
                   {/* Content */}
                   <div className={cn(
-                    'relative p-3 sm:p-3.5 flex items-center gap-3',
+                    'relative p-1.5 sm:p-2 flex items-center gap-3',
                     'bg-white dark:bg-[#1a1a1a]',
                     isSelected && mode.bgColor
                   )}>
@@ -151,7 +151,7 @@ export function AIModeSelector({ selectedMode, onModeChange, primaryColor = '#41
 
                     {/* Text Content */}
                     <div className="flex-1 text-left min-w-0">
-                      <div className="flex items-center gap-2 mb-0.5">
+                      <div className="flex items-center gap-2 mb-0">
                         <h4
                           className={cn(
                             'text-sm sm:text-base font-bold transition-colors duration-300 truncate',
@@ -172,7 +172,7 @@ export function AIModeSelector({ selectedMode, onModeChange, primaryColor = '#41
                               exit={{ scale: 0, opacity: 0 }}
                               transition={{ type: 'spring', stiffness: 500, damping: 30 }}
                               className={cn(
-                                'flex-shrink-0 px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wide',
+                                'flex-shrink-0 px-2 py-0 rounded-full text-[10px] font-bold uppercase tracking-wide',
                                 `bg-gradient-to-r ${mode.gradient} text-white shadow-sm`
                               )}
                             >
@@ -231,7 +231,7 @@ export function AIModeSelector({ selectedMode, onModeChange, primaryColor = '#41
                         exit={{ scaleX: 0 }}
                         transition={{ duration: 0.3 }}
                         className={cn(
-                          'absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r origin-left',
+                          'absolute bottom-0 left-0 right-0 h-0.5 bg-gradient-to-r origin-left',
                           mode.gradient
                         )}
                       />

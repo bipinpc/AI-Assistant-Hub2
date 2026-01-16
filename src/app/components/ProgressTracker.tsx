@@ -17,7 +17,7 @@ export function ProgressTracker({ steps, primaryColor = '#3b82f6' }: ProgressTra
   };
 
   return (
-    <div className="border-b border-gray-200 dark:border-white/[0.08] bg-gradient-to-b from-gray-50/80 via-white to-white dark:from-[#141414] dark:via-[#0f0f0f] dark:to-[#0f0f0f] px-4 sm:px-6 py-4 sm:py-5 overflow-x-auto shadow-sm dark:shadow-none">
+    <div className="border-b border-gray-200 dark:border-white/[0.08] bg-gradient-to-b from-gray-50/80 via-white to-white dark:from-[#141414] dark:via-[#0f0f0f] dark:to-[#0f0f0f] px-4 sm:px-6 py-2 sm:py-2.5 overflow-x-auto shadow-sm dark:shadow-none">
       <div className="flex items-center justify-between min-w-max sm:min-w-0">
         {steps.map((step, index) => (
           <div key={step.id} className="flex flex-1 items-center">
